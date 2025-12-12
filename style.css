@@ -1,0 +1,66 @@
+
+body{
+    background:linear-gradient(45deg,#0a0a0a,#3a4452);
+    width:100%;
+    height: 100vh;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    
+}
+.calculator
+{
+   
+
+color: rgb(82, 60, 60);
+border:1px solid #717377;
+border-radius: 16px;
+padding:10px;
+background: transparent;
+box-shadow: 0px 3px 15px rgba(113,115,119,0.3 );
+}
+ input
+{
+
+  width:260px;
+  border:none;
+  padding:24px;
+  margin:10px;
+    background: transparent;
+    box-shadow: 0px 3px 15px rgba(84, 84, 84, 0.1);
+    font-size: 40px;
+    text-align: right;
+}
+button
+{
+    border:none;
+    width:60px;
+    height:60px;
+    margin: 10px;
+    border-radius: 50%;
+    background: transparent;
+    color:#ffffff;
+    font-size:20px;
+    box-shadow:-8px -8px 15px rgba(230, 226, 226, 0.1)
+}
+input::placeholder
+{
+    color:rgba(132, 136, 136, 0.416);
+    text-decoration: none;
+
+
+}
+
+.opbtn
+{
+    color:rgb(0, 255, 115);
+}
+.eqbtn
+{
+    background-color: rgb(215, 166, 73);
+}
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
